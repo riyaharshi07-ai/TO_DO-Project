@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Little Wins</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ── LOGIN SCREEN ── -->
+<div id="login-screen">
+  <div class="login-box">
+    <div class="login-brand">
+      <span class="trophy">🏆</span>
+      <h1>Little Wins</h1>
+      <p>Every task done is a victory.</p>
+    </div>
+    <label class="login-label" for="login-name">Your Name</label>
+    <input class="login-input" id="login-name" type="text" placeholder="Enter your name " autocomplete="off" maxlength="30">
+    <label class="login-label" for="login-pass">Password</label>
+    <input class="login-input" id="login-pass" type="password" placeholder="Enter your password">
+    <button class="login-btn" id="login-btn">Get Started →</button>
+    <div class="login-error" id="login-error"></div>
+    <p class="login-hint">Demo password: <span>wins2026</span></p>
+  </div>
+</div>
+
+<!-- ── MAIN APP ── -->
+<div id="app">
+  <header class="app-header">
+    <div class="header-left">
+      <h1>Little <span>Wins</span> 🏆</h1>
+      <div class="date-line" id="date-line"></div>
+    </div>
+    <div class="header-right">
+      <div class="user-badge">
+        <div class="user-avatar" id="user-avatar"></div>
+        <span class="user-name" id="user-name-display"></span>
+      </div>
+      <button class="logout-btn" id="logout-btn">Sign out</button>
+    </div>
+  </header>
+
+  <!-- Statistic section -->
+  <div class="stats-bar">
+    <div class="stat-card">
+      <div class="stat-number" id="stat-total">0</div>
+      <div class="stat-label">Total Tasks</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-number accent" id="stat-pending">0</div>
+      <div class="stat-label">Pending</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-number green" id="stat-done">0</div>
+      <div class="stat-label">Completed</div>
+    </div>
+  </div>
+
+  <!-- Progress section -->
+  <div class="progress-section">
+    <div class="progress-top">
+      <span class="progress-label">Today's Progress</span>
+      <span class="progress-pct" id="progress-pct">0%</span>
+    </div>
+    <div class="progress-track">
+      <div class="progress-fill" id="progress-fill"></div>
+    </div>
+  </div>
+
+  <!-- Add Task section -->
+  <div class="add-section">
+    <div class="add-row">
+      <input class="task-input" id="task-input" type="text" placeholder="What's your next win? " maxlength="120">
+      <button class="add-btn" id="add-btn">
+        <span class="plus">+</span> Add Task
+      </button>
+    </div>
+  </div>
+
+  <!-- Filter section -->
+  <div class="filter-bar">
+    <button class="filter-btn active" data-filter="all">All <span class="filter-count" id="fc-all">0</span></button>
+    <button class="filter-btn pending-filter" data-filter="pending">Pending <span class="filter-count" id="fc-pending">0</span></button>
+    <button class="filter-btn done-filter" data-filter="completed">Completed <span class="filter-count" id="fc-done">0</span></button>
+  </div>
+
+  <!-- Task List -->
+  <div class="tasks-section" id="task-list"></div>
+</div>
+
+<!-- Toast -->
+<div class="toast" id="toast"></div>
+<script src="script.js"></script>
+</body>
+</html> 
